@@ -19,6 +19,14 @@ const H = 420;
 
 const covers = [
   {
+    filename: "does-google-maps-work-in-china.png",
+    label: "ESSENTIALS",
+    line1: "Maps in",
+    line2: "China",
+    accent: "#0f172a",
+    labelColor: "#64748b",
+  },
+  {
     filename: "china-travel-checklist.png",
     label: "ESSENTIALS",
     line1: "China Travel",

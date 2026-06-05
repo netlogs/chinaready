@@ -12,6 +12,25 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    slug: "does-google-maps-work-in-china",
+    title: "Does Google Maps Work in China? What to Use Instead (2026)",
+    description:
+      "Google Maps is blocked in mainland China, and even over a VPN your location drifts because of China's GCJ-02 coordinate offset. Here's what actually works — Amap, Baidu, and Apple Maps compared — plus offline options for foreign travellers.",
+    category: "essentials",
+    readingTime: "7 min",
+    publishedAt: "2026-06-05",
+    coverImage: "/images/guides/does-google-maps-work-in-china.png",
+    related: ["china-esim-guide", "vpn-china-setup-guide", "china-travel-checklist"],
+    faqs: [
+      { q: "Does Google Maps work in China?", a: "Partly. The Google Maps app and website are blocked by the Great Firewall, so search, directions, and live traffic won't load on a normal Chinese connection. Even with a VPN or international eSIM, your blue dot is offset by 100–500 metres because China encrypts map coordinates (the GCJ-02 system), so turn-by-turn navigation is unreliable. For getting around, a local app like Amap or Baidu Maps works far better." },
+      { q: "Can I use Google Maps in China with a VPN?", a: "Yes, a VPN or international eSIM will load Google Maps. But it only fixes access, not accuracy — because of China's GCJ-02 coordinate offset, your position still drifts by a few hundred metres, so it's fine for seeing where things are, not for precise walking or driving directions." },
+      { q: "Does China have a Google Maps equivalent?", a: "Yes. Amap (Gaode/高德) and Baidu Maps (百度地图) are the two dominant navigation apps in China — accurate, real-time, and integrated with metro, taxi, and ride-hailing. Amap has the best English support and also powers Apple Maps in China." },
+      { q: "What is the best map app for foreigners in China?", a: "Amap (Gaode) is the best all-round choice for most foreign visitors — it has an English interface, accurate transit and driving directions, and built-in taxi/DiDi booking. Apple Maps (which uses Amap data in China) is the easiest if you have an iPhone and want zero setup." },
+      { q: "How do I navigate China without Google Maps?", a: "Install Amap or Baidu Maps before or after you arrive (both are free), or just use Apple Maps on an iPhone — it works in China without a VPN. For offline backup, download an OsmAnd or Maps.me map of your cities before departure." },
+      { q: "Does Apple Maps work in China?", a: "Yes. Apple Maps works in mainland China without a VPN because it uses local Amap (Gaode) data and licensing. It has an English interface and accurate directions, making it the simplest option for iPhone users." },
+    ],
+  },
+  {
     slug: "chinaready-app-guide",
     title: "ChinaReady App: Features and How It Works",
     description:

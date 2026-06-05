@@ -1,0 +1,91 @@
+## The Short Answer
+
+**No — Google Maps does not work normally in mainland China, and a VPN only half-fixes it.**
+
+There are two separate problems, and most guides only tell you about the first one:
+
+1. **It's blocked.** The Google Maps app, website (maps.google.com), and the embedded maps inside other apps are all behind the Great Firewall. On a normal Chinese connection, search and directions just spin and never load.
+2. **Even unblocked, your location is wrong.** This is the part almost nobody explains. China requires all maps to use an encrypted coordinate system (GCJ-02), which shifts real-world positions by **100–500 metres**. So even over a VPN or international eSIM, Google's blue dot lands you a block or two away from where you actually are — useless for walking or driving directions.
+
+The practical takeaway: use a VPN/eSIM if you just want to *look something up* on Google Maps, but for actually getting around China, install a local app. We compare them below.
+
+---
+
+## Why Google Maps Fails in China (Both Reasons)
+
+**The Great Firewall blocks it.** Google pulled its services out of mainland China in 2010. Maps, Search, Gmail, YouTube — all blocked. Google Maps has no working servers inside the country, so the app can't fetch tiles, search results, or routing.
+
+**The coordinate offset breaks accuracy.** China classifies precise geographic coordinates as state-regulated data. Every legal map must convert true GPS positions (the WGS-84 standard your phone's GPS chip reports) into the offset GCJ-02 system before display. Foreign apps like Google Maps don't apply this conversion correctly, so your GPS location and the map underneath it don't line up. The error isn't fixed — it varies by location, which is why you can't just "nudge" the map to compensate.
+
+This is why a VPN alone is never a complete fix: it restores *access*, but the underlying map data is still misaligned.
+
+---
+
+## Can You Use Google Maps in China With a VPN?
+
+Yes, but know what you're getting:
+
+- **With a VPN or international eSIM:** Google Maps loads. You can search places, read reviews, and see the general layout of a city.
+- **What still doesn't work well:** Live turn-by-turn navigation, because the location offset means the app thinks you're 100–500m from your true position. Walking directions in particular become guesswork.
+
+If you want connectivity sorted before you land, an [international eSIM](/guides/china-esim-guide) is the lowest-friction option — it routes through an overseas network, so Google Maps loads without configuring a VPN at all. If you prefer a VPN, see our [VPN setup guide for China](/guides/vpn-china-setup-guide) for the ones that actually work in 2026.
+
+**Bottom line:** a VPN is fine for *checking* Google Maps. For real navigation, switch to a local app.
+
+---
+
+## Best Google Maps Alternatives in China (Compared)
+
+Three apps cover almost every traveller. Here's how they stack up for a foreign visitor:
+
+| | Amap (Gaode / 高德) | Baidu Maps (百度地图) | Apple Maps |
+|---|---|---|---|
+| English interface | Yes (good) | Partial / mostly Chinese | Yes (full) |
+| Works without VPN | Yes | Yes | Yes |
+| Accurate live navigation | Yes | Yes | Yes (uses Amap data) |
+| Foreign phone sign-up | Easy | Sometimes needs Chinese number | No sign-up needed |
+| Metro + bus routing | Yes | Yes | Yes |
+| Built-in taxi / DiDi | Yes | Yes | No |
+| Best for | Most foreign travellers | Power users, deep local data | iPhone users wanting zero setup |
+
+### Amap (Gaode) — best all-round for foreigners
+
+Amap has the most usable English interface of the Chinese map apps, accurate transit and driving directions, and built-in taxi/[DiDi](/guides/china-travel-checklist) booking. It's also the data source behind Apple Maps in China. For most visitors, this is the one to install.
+
+### Baidu Maps — most detailed, more Chinese
+
+Baidu has the deepest local data (tiny shops, indoor maps, building-level detail) but its English support is weaker and sign-up sometimes asks for a Chinese phone number. Choose it if you want maximum detail and don't mind some Chinese.
+
+### Apple Maps — easiest if you have an iPhone
+
+The sleeper pick. Apple Maps works in mainland China out of the box, no VPN, full English, accurate directions — because it licenses local Amap data. If you're on an iPhone and want zero setup, just use Apple Maps.
+
+---
+
+## Offline Maps as a Backup
+
+Even with a local app installed, it's worth carrying an offline map for the moments you have no signal — a metro tunnel, a rural temple, a dead eSIM:
+
+- **OsmAnd** — download full city maps before you leave; works entirely offline with search and routing. English. Free for a few map regions.
+- **Maps.me** — simpler, fully offline, good for walking. English interface.
+- **Apple Maps / Amap offline** — both let you cache an area; download your city while on hotel WiFi.
+
+Download these on home WiFi **before departure**, or over an [eSIM](/guides/china-esim-guide) once you arrive.
+
+---
+
+## What to Set Up Before You Land
+
+A 5-minute pre-departure routine saves you standing lost outside the airport:
+
+- [ ] Install **Amap** (or rely on **Apple Maps** if you're on iPhone)
+- [ ] Sort connectivity — an [international eSIM](/guides/china-esim-guide) (no VPN needed) or a [VPN](/guides/vpn-china-setup-guide) if you'll use a local SIM
+- [ ] Download an **offline map** of each city you'll visit
+- [ ] Set up [Alipay or WeChat Pay](/guides/how-to-set-up-alipay-wechat-pay-as-tourist) — you'll book taxis and metro through them
+- [ ] Save key addresses (hotel, embassy) in Chinese characters, since taxi drivers may not read pinyin
+
+Navigation is just one piece of arriving prepared. The full pre-departure list is in our [complete China travel checklist](/guides/china-travel-checklist).
+
+---
+
+Google Maps will let you *look* at China, but a local app is what gets you around it. Set up Amap (or Apple Maps), sort your connectivity, and cache an offline map before you fly. [Download the ChinaReady app](https://apps.apple.com/us/app/china-ready/id6761592022) to get the full pre-departure checklist, payment setup, and navigation guides in one place.
